@@ -14,6 +14,7 @@ A practical, human-directed guide to starting and maintaining a clear, safe, use
 | Set expectations and boundaries | [Human–AI Working Agreement](WORKING_AGREEMENT.md) |
 | Keep a private record between sessions | [Continuity Note Template](CONTINUITY_NOTE_TEMPLATE.md) |
 | Publish or share material safely | [Privacy and Publication Rules](PRIVACY_AND_PUBLICATION.md) |
+| Report a security vulnerability privately | [Security Policy](SECURITY.md) |
 | See what has changed | [Changelog](CHANGELOG.md) |
 
 ## Recommended route for first-time readers
@@ -41,6 +42,7 @@ A practical, human-directed guide to starting and maintaining a clear, safe, use
 - `WORKING_AGREEMENT.md` — adaptable collaboration expectations.
 - `CONTINUITY_NOTE_TEMPLATE.md` — private-use template; do not publish completed notes.
 - `PRIVACY_AND_PUBLICATION.md` — safeguards for separating public and private material.
+- `SECURITY.md` — vulnerability reporting and coordinated disclosure policy.
 - `CHANGELOG.md` — notable revisions.
 
 ## Important privacy note
