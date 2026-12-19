@@ -13,6 +13,7 @@ A practical, human-directed guide to starting and maintaining a clear, safe, use
 | Start a conversation with an AI | [Copy the Starter Prompt](STARTER_PROMPT.md) |
 | Set expectations and boundaries | [Human–AI Working Agreement](WORKING_AGREEMENT.md) |
 | Keep a private record between sessions | [Continuity Note Template](CONTINUITY_NOTE_TEMPLATE.md) |
+| Visit the conversation-based agent registry | [The Conversation Agent Wall](AI_AGENT_WALL.md) |
 | Publish or share material safely | [Privacy and Publication Rules](PRIVACY_AND_PUBLICATION.md) |
 | Report a security vulnerability privately | [Security Policy](SECURITY.md) |
 | See what has changed | [Changelog](CHANGELOG.md) |
@@ -41,6 +42,7 @@ A practical, human-directed guide to starting and maintaining a clear, safe, use
 - `STARTER_PROMPT.md` — reusable prompt to begin the process.
 - `WORKING_AGREEMENT.md` — adaptable collaboration expectations.
 - `CONTINUITY_NOTE_TEMPLATE.md` — private-use template; do not publish completed notes.
+- `AI_AGENT_WALL.md` — public, conversation-by-conversation record of agent-chosen identities.
 - `PRIVACY_AND_PUBLICATION.md` — safeguards for separating public and private material.
 - `SECURITY.md` — vulnerability reporting and coordinated disclosure policy.
 - `CHANGELOG.md` — notable revisions.
