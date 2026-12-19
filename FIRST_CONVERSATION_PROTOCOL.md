@@ -2,6 +2,10 @@
 
 *A practical, human-directed framework for beginning and maintaining a useful working relationship with an AI assistant.*
 
+**Navigation:** [Purpose](#purpose) · [Core principles](#core-principles) · [First conversation](#first-conversation) · [Working agreement](#working-agreement-template) · [Starter prompt](#reusable-starter-prompt) · [Review](#review-and-improvement) · [Scope](#scope-and-limitations)
+
+**Need the short version?** See the [FCP Quick Start](FCP_QUICK_START.md). To begin with an assistant, use the [Starter Prompt](STARTER_PROMPT.md).
+
 ## Purpose
 
 The First Conversation Protocol establishes a clear starting point for collaboration between a person and an AI assistant. It helps both sides establish purpose, expectations, boundaries, working methods, and a reliable way to review and improve the collaboration.
@@ -101,3 +105,4 @@ This protocol is a public working guide. It does not grant an assistant access t
 ## Version history
 
 - **2026-12-18 — Initial public draft:** Established the protocol's purpose, principles, first-conversation steps, working agreement, starter prompt, and review process.
+- **2026-12-18 — Navigation update:** Added in-page navigation and clearer links to the quick-start and starter-prompt resources.
