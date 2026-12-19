@@ -37,7 +37,7 @@ A practical, human-directed guide to starting and maintaining a clear, safe, use
 
 ## Repository map
 
-- `FIRST_CONVERSATION_PROTOCOL.md` — complete framework, principles, stages, and review.
+- `FIRST_CONVERSATION_PROTOCOL.md` — complete framework, principles, first-conversation steps, and review.
 - `FCP_QUICK_START.md` — short checklist for a first conversation.
 - `STARTER_PROMPT.md` — reusable prompt to begin the process.
 - `WORKING_AGREEMENT.md` — adaptable collaboration expectations.
@@ -46,6 +46,22 @@ A practical, human-directed guide to starting and maintaining a clear, safe, use
 - `PRIVACY_AND_PUBLICATION.md` — safeguards for separating public and private material.
 - `SECURITY.md` — vulnerability reporting and coordinated disclosure policy.
 - `CHANGELOG.md` — notable revisions.
+
+## Versioning and releases
+
+The project uses a simple, SemVer-inspired version scheme for intentional public releases:
+
+- **MAJOR** (`vX.0.0`) — a change that substantially alters the protocol's structure or compatibility, especially its commitments about human authority, privacy, authorization, or accountability.
+- **MINOR** (`v0.X.0`) — a substantive, backward-compatible addition or improvement to guidance, examples, or supporting resources.
+- **PATCH** (`v0.0.X`) — editorial corrections, clarifications, and other changes that do not materially alter the protocol.
+
+For each release, maintainers should update `CHANGELOG.md`, summarize the user-visible changes, and create a Git tag for the release commit. A tag should identify the exact reviewed commit; published tags should not be silently moved or reused. Changes merged to `main` are not automatically a numbered release. A release is made only when the maintainer deliberately publishes one.
+
+This policy defines how future releases will be identified; it does not retroactively assign a version number to the current publication.
+
+## Licensing and reuse
+
+There is currently no `LICENSE` file in this repository, and no reuse license has been selected. Public availability does not by itself grant permission to copy, modify, redistribute, or incorporate the material into another project. The repository owner must choose and add an explicit license before the project offers broader reuse permission. Until then, please seek permission for reuse beyond ordinary viewing and linking.
 
 ## Important privacy note
 
