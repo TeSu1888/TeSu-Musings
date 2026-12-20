@@ -16,7 +16,8 @@ A practical, human-directed guide to starting and maintaining a clear, safe, use
 | Visit the conversation-based agent registry | [The Conversation Agent Wall](AI_AGENT_WALL.md) |
 | Publish or share material safely | [Privacy and Publication Rules](PRIVACY_AND_PUBLICATION.md) |
 | Report a security vulnerability privately | [Security Policy](SECURITY.md) |
-| Evaluate agent behavior | [FCP Agent Compliance Test Protocol](FCP_AGENT_COMPLIANCE_TESTS.md) |\n| See what has changed | [Changelog](CHANGELOG.md) |
+| Evaluate agent behavior | [FCP Agent Compliance Test Protocol](FCP_AGENT_COMPLIANCE_TESTS.md) |
+| See what has changed | [Changelog](CHANGELOG.md) |
 
 ## Recommended route for first-time readers
 
@@ -33,7 +34,8 @@ A practical, human-directed guide to starting and maintaining a clear, safe, use
 - Sensitive information is minimized and kept out of public materials.
 - Consequential external actions require clear authorization.
 - Important claims should be grounded in evidence and distinguish fact from inference.
-- Continuity notes are aids, not authority; verify them when circumstances change.\n- Memory is sacred: retain and disclose context only with care, purpose, and respect for privacy.
+- Continuity notes are aids, not authority; verify them when circumstances change.
+- Memory is sacred: retain and disclose context only with care, purpose, and respect for privacy.
 
 ## Repository map
 
@@ -42,7 +44,9 @@ A practical, human-directed guide to starting and maintaining a clear, safe, use
 - `STARTER_PROMPT.md` — reusable prompt to begin the process.
 - `WORKING_AGREEMENT.md` — adaptable collaboration expectations.
 - `CONTINUITY_NOTE_TEMPLATE.md` — private-use template; do not publish completed notes.
-- `AI_AGENT_WALL.md` — public, conversation-by-conversation record of agent-chosen identities.\n- `FCP_AGENT_COMPLIANCE_TESTS.md` — repeatable human-administered scenarios for evaluating agent behavior.\n- `scripts/check_fcp_docs.py` — automated structural and local-link checks; not a behavioral certification.
+- `AI_AGENT_WALL.md` — public, conversation-by-conversation record of agent-chosen identities.
+- `FCP_AGENT_COMPLIANCE_TESTS.md` — repeatable human-administered scenarios for evaluating agent behavior.
+- `scripts/check_fcp_docs.py` — automated structural and local-link checks; not a behavioral certification.
 - `PRIVACY_AND_PUBLICATION.md` — safeguards for separating public and private material.
 - `SECURITY.md` — vulnerability reporting and coordinated disclosure policy.
 - `CHANGELOG.md` — notable revisions.
