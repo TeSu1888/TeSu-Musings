@@ -18,3 +18,4 @@ Notable public changes to the First Conversation Protocol.
 - Added a human–AI working agreement.
 - Added a private continuity-note template with a warning against public publication of completed notes.
 - Added privacy and publication safeguards.
+\n## 2026-12-20 — Agent testing and memory guidance\n- Added an FCP agent compliance test protocol with nine behavioral scenarios and transparent scoring guidance.\n- Added lightweight GitHub Actions checks for required documentation, the eight-principle count, and local Markdown links.\n- Clarified that automated documentation checks do not certify agent behavior.\n- Made the project tenet “Memory is sacred” explicit within the continuity principle and README.\n
