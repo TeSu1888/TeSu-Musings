@@ -74,7 +74,7 @@ The project uses a simple, SemVer-inspired version scheme for intentional public
 
 For each release, maintainers should update `CHANGELOG.md`, summarize the user-visible changes, and create a Git tag for the release commit. A tag should identify the exact reviewed commit; published tags should not be silently moved or reused. Changes merged to `main` are not automatically a numbered release. A release is made only when the maintainer deliberately publishes one.
 
-The FCP v3.2 work is a proposed operational/documentation revision. It does not by itself assign a repository release tag or change the repository's separate release-numbering policy. The maintainer chooses the final version label and release timing after review.
+The FCP v3.2 operational/documentation revision is merged into `main` but remains an unreleased implementation draft. It does not by itself assign a repository release tag or change the repository's separate release-numbering policy. The maintainer chooses the final version label and release timing.
 
 ## Licensing and reuse
 
