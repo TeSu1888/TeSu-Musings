@@ -29,9 +29,19 @@ def main():
         else:
             print(f"FAIL: expected eight numbered core principles; found {len(principles)}")
             ok = False
-        for heading in ("## Purpose", "## Core principles", "## First conversation", "## Review and improvement", "## Scope and limitations"):
+        for heading in (
+            "## Purpose", "## Core principles", "## Three-layer operating model",
+            "### Layer 1 — Essential session establishment",
+            "### Layer 2 — Task-dependent source orientation",
+            "### Layer 3 — Meaningful contribution and continuity",
+            "## Review and improvement", "## Scope and limitations",
+        ):
             if heading not in protocol:
                 print(f"FAIL: protocol is missing heading: {heading}")
+                ok = False
+        for phrase in ("Memory is sacred", "conversation-level attribution"):
+            if phrase not in protocol:
+                print(f"FAIL: protocol is missing required concept: {phrase}")
                 ok = False
 
     broken = []

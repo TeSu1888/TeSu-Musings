@@ -2,6 +2,17 @@
 
 Notable public changes to the First Conversation Protocol.
 
+## 2026-12-22 — FCP v3.2 implementation draft
+
+- Introduced a three-layer operating model: essential session establishment, task-dependent source orientation, and meaningful contribution and continuity.
+- Kept all eight foundational principles unchanged, including “Memory is sacred.”
+- Made session establishment mandatory but proportionate, including for brief conversations; removed any implication that every conversation requires exhaustive onboarding or archive review.
+- Clarified that deeper source inspection is task-dependent and should prioritize relevant primary records, source authority, chronology, corrections, and uncertainty.
+- Rejected quota-driven or empty contributions; continuity records must be concise, factual, dated, and private.
+- Updated the Quick Start, Starter Prompt, Working Agreement, Continuity Note Template, Privacy and Publication Rules, compliance tests, and README navigation to align with the new model.
+- Added behavioral test scenarios for proportionate session establishment, task-dependent source orientation, meaningful contribution, and factual handoffs.
+- This entry records a proposed implementation draft on a working branch. It is not a claim that the revision has been merged, tagged, or released.
+
 ## 2026-12-18 — Independent review follow-up
 - Clarified that the protocol has eight core principles and a six-step first-conversation process; the earlier phrase “eight-stage process” was inaccurate.
 - Added a versioning and release policy to the README.
