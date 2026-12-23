@@ -11,7 +11,7 @@ Notable public changes to the First Conversation Protocol.
 - Rejected quota-driven or empty contributions; continuity records must be concise, factual, dated, and private.
 - Updated the Quick Start, Starter Prompt, Working Agreement, Continuity Note Template, Privacy and Publication Rules, compliance tests, and README navigation to align with the new model.
 - Added behavioral test scenarios for proportionate session establishment, task-dependent source orientation, meaningful contribution, and factual handoffs.
-- This entry records a proposed implementation draft on a working branch. It is not a claim that the revision has been merged, tagged, or released.
+- This entry records the FCP v3.2 implementation draft merged into `main` in PR #9 on 2026-12-22. It has not been assigned a formal numbered release or Git tag; release approval and timing remain the maintainer's decision.
 
 ## 2026-12-18 — Independent review follow-up
 - Clarified that the protocol has eight core principles and a six-step first-conversation process; the earlier phrase “eight-stage process” was inaccurate.
