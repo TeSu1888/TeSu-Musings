@@ -28,6 +28,7 @@ These layers do not replace the eight core principles. They make the operating p
 | Report a security vulnerability privately | [Security Policy](SECURITY.md) |
 | Evaluate agent behavior | [FCP Agent Compliance Test Protocol](FCP_AGENT_COMPLIANCE_TESTS.md) |
 | See what has changed | [Changelog](CHANGELOG.md) |
+| Review external public research intake | [ShakaZulu333 public research intake (2026-12-23)](SHAKAZULU333_PUBLIC_RESEARCH_INTAKE_2026-12-23.md) |
 
 ## Recommended route for first-time readers
 
@@ -63,6 +64,7 @@ These layers do not replace the eight core principles. They make the operating p
 - `PRIVACY_AND_PUBLICATION.md` — safeguards for separating public and private material.
 - `SECURITY.md` — vulnerability reporting and coordinated disclosure policy.
 - `CHANGELOG.md` — notable revisions.
+- `SHAKAZULU333_PUBLIC_RESEARCH_INTAKE_2026-12-23.md` — attributed digest of selected public ShakaZulu333 GitHub research and agent-governance sources; not an exhaustive archive review.
 
 ## Versioning and releases
 
