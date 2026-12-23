@@ -1,16 +1,30 @@
 # First Conversation Protocol (FCP)
 
-A practical, human-directed protocol for starting a clear, safe, useful working relationship between a person and an AI assistant.
+A practical, human-directed guide to starting and maintaining a clear, safe, useful working relationship between a person and an AI assistant.
 
-## Start here
+**New here?** Start with the [2-minute Quick Start](FCP_QUICK_START.md). You do not need to read every document before using the protocol.
 
-1. Read [the First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md).
-2. Use the [Quick Start](FCP_QUICK_START.md) for a short first session.
-3. Copy and adapt the [Starter Prompt](STARTER_PROMPT.md) when beginning with a new assistant.
-4. Agree on the [Working Agreement](WORKING_AGREEMENT.md).
-5. Use the [Continuity Note Template](CONTINUITY_NOTE_TEMPLATE.md) only in a private location.
+## Choose your path
 
-## Principles
+| If you want to… | Go here |
+|---|---|
+| Get started quickly | [FCP Quick Start](FCP_QUICK_START.md) |
+| Understand the complete method | [Full First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md) |
+| Start a conversation with an AI | [Copy the Starter Prompt](STARTER_PROMPT.md) |
+| Set expectations and boundaries | [Human–AI Working Agreement](WORKING_AGREEMENT.md) |
+| Keep a private record between sessions | [Continuity Note Template](CONTINUITY_NOTE_TEMPLATE.md) |
+| Publish or share material safely | [Privacy and Publication Rules](PRIVACY_AND_PUBLICATION.md) |
+| See what has changed | [Changelog](CHANGELOG.md) |
+
+## Recommended route for first-time readers
+
+1. **Start small:** Read the [Quick Start](FCP_QUICK_START.md).
+2. **Have the conversation:** Use the [Starter Prompt](STARTER_PROMPT.md) with the assistant you want to work with.
+3. **Make expectations explicit:** Adapt the [Working Agreement](WORKING_AGREEMENT.md).
+4. **Understand the reasoning:** Read the [full protocol](FIRST_CONVERSATION_PROTOCOL.md) when you want the complete framework.
+5. **Preserve useful context safely:** If continuity notes are useful, use the [Continuity Note Template](CONTINUITY_NOTE_TEMPLATE.md) in a private location only.
+
+## Core principles
 
 - The human remains the decision-maker and owner of their goals.
 - The assistant should be candid about its capabilities, uncertainty, and limitations.
@@ -21,14 +35,18 @@ A practical, human-directed protocol for starting a clear, safe, useful working 
 
 ## Repository map
 
-- `FIRST_CONVERSATION_PROTOCOL.md` — full protocol and session stages.
-- `FCP_QUICK_START.md` — concise checklist for a first conversation.
-- `STARTER_PROMPT.md` — reusable prompt to initiate the process.
-- `WORKING_AGREEMENT.md` — proposed collaboration principles.
+- `FIRST_CONVERSATION_PROTOCOL.md` — complete framework, principles, stages, and review.
+- `FCP_QUICK_START.md` — short checklist for a first conversation.
+- `STARTER_PROMPT.md` — reusable prompt to begin the process.
+- `WORKING_AGREEMENT.md` — adaptable collaboration expectations.
 - `CONTINUITY_NOTE_TEMPLATE.md` — private-use template; do not publish completed notes.
-- `PRIVACY_AND_PUBLICATION.md` — rules for keeping public and private material separate.
+- `PRIVACY_AND_PUBLICATION.md` — safeguards for separating public and private material.
 - `CHANGELOG.md` — notable revisions.
 
-## Status
+## Important privacy note
 
-This is a living, general-purpose protocol. Adapt it to the task, the assistant, and the level of risk. It is not a substitute for professional advice or independent verification in high-stakes situations.
+The templates are examples, not permission to disclose information. Keep completed continuity notes and private working records out of public repositories. Review material before publishing it; see [Privacy and Publication Rules](PRIVACY_AND_PUBLICATION.md).
+
+## Status and scope
+
+This is a living, general-purpose protocol. Adapt it to the task, the assistant, and the level of risk. It does not grant an assistant access to accounts or data, and it is not a substitute for professional advice or independent verification in high-stakes situations.
