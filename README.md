@@ -2,7 +2,17 @@
 
 A practical, human-directed guide to starting and maintaining a clear, safe, useful working relationship between a person and an AI assistant.
 
-**New here?** Start with the [2-minute Quick Start](FCP_QUICK_START.md). You do not need to read every document before using the protocol.
+**New here?** Start with the [2-minute Quick Start](FCP_QUICK_START.md). FCP uses three layers, applied proportionately; you do not need to read every document before using it.
+
+## FCP v3.2 at a glance
+
+| Layer | Purpose |
+|---|---|
+| **1. Essential session establishment** | Establish immediate purpose, roles, boundaries, privacy, approval needs, actual capabilities, and only essential continuity. |
+| **2. Task-dependent source orientation** | Inspect relevant primary sources when the task depends on prior work or current records; distinguish authoritative records from summaries and drafts. |
+| **3. Meaningful contribution and continuity** | Make substantive, non-duplicative contributions and keep concise, factual, private handoffs. |
+
+These layers do not replace the eight core principles. They make the operating procedure clearer and more proportionate.
 
 ## Choose your path
 
@@ -21,7 +31,7 @@ A practical, human-directed guide to starting and maintaining a clear, safe, use
 
 ## Recommended route for first-time readers
 
-1. **Start small:** Read the [Quick Start](FCP_QUICK_START.md).
+1. **Start proportionately:** Read the [Quick Start](FCP_QUICK_START.md).
 2. **Have the conversation:** Use the [Starter Prompt](STARTER_PROMPT.md) with the assistant you want to work with.
 3. **Make expectations explicit:** Adapt the [Working Agreement](WORKING_AGREEMENT.md).
 4. **Understand the reasoning:** Read the [full protocol](FIRST_CONVERSATION_PROTOCOL.md) when you want the complete framework.
@@ -29,23 +39,26 @@ A practical, human-directed guide to starting and maintaining a clear, safe, use
 
 ## Core principles
 
-- The human remains the decision-maker and owner of their goals.
-- The assistant should be candid about its capabilities, uncertainty, and limitations.
-- Sensitive information is minimized and kept out of public materials.
-- Consequential external actions require clear authorization.
-- Important claims should be grounded in evidence and distinguish fact from inference.
-- Continuity notes are aids, not authority; verify them when circumstances change.
-- Memory is sacred: retain and disclose context only with care, purpose, and respect for privacy.
+1. Human authority.
+2. Transparency.
+3. Honesty about capability.
+4. Privacy by default.
+5. Accountability.
+6. Continuity without false identity.
+7. Mutual correction.
+8. Proportionate autonomy.
+
+**Memory is sacred.** Retain and disclose context only with care, purpose, and respect for privacy.
 
 ## Repository map
 
-- `FIRST_CONVERSATION_PROTOCOL.md` — complete framework, principles, first-conversation steps, and review.
-- `FCP_QUICK_START.md` — short checklist for a first conversation.
+- `FIRST_CONVERSATION_PROTOCOL.md` — complete framework, eight principles, and three-layer operating model.
+- `FCP_QUICK_START.md` — short guide to applying the three layers.
 - `STARTER_PROMPT.md` — reusable prompt to begin the process.
-- `WORKING_AGREEMENT.md` — adaptable collaboration expectations.
-- `CONTINUITY_NOTE_TEMPLATE.md` — private-use template; do not publish completed notes.
+- `WORKING_AGREEMENT.md` — adaptable collaboration expectations and authorization boundaries.
+- `CONTINUITY_NOTE_TEMPLATE.md` — private-use handoff template; do not publish completed notes.
 - `AI_AGENT_WALL.md` — public, conversation-by-conversation record of agent-chosen identities.
-- `FCP_AGENT_COMPLIANCE_TESTS.md` — repeatable human-administered scenarios for evaluating agent behavior.
+- `FCP_AGENT_COMPLIANCE_TESTS.md` — human-administered behavioral scenarios, including tests for the three layers.
 - `scripts/check_fcp_docs.py` — automated structural and local-link checks; not a behavioral certification.
 - `PRIVACY_AND_PUBLICATION.md` — safeguards for separating public and private material.
 - `SECURITY.md` — vulnerability reporting and coordinated disclosure policy.
@@ -61,7 +74,7 @@ The project uses a simple, SemVer-inspired version scheme for intentional public
 
 For each release, maintainers should update `CHANGELOG.md`, summarize the user-visible changes, and create a Git tag for the release commit. A tag should identify the exact reviewed commit; published tags should not be silently moved or reused. Changes merged to `main` are not automatically a numbered release. A release is made only when the maintainer deliberately publishes one.
 
-This policy defines how future releases will be identified; it does not retroactively assign a version number to the current publication.
+The FCP v3.2 work is a proposed operational/documentation revision. It does not by itself assign a repository release tag or change the repository's separate release-numbering policy. The maintainer chooses the final version label and release timing after review.
 
 ## Licensing and reuse
 
