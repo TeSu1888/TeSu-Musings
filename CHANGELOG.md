@@ -2,6 +2,12 @@
 
 Notable public changes to the First Conversation Protocol.
 
+## 2026-12-23 — Focused second-pass public research review
+- Added a source-linked follow-up examining ShakaZulu333's public archive-review protocol, collective research intelligence, memory sovereignty, identity continuity, independent-baseline method, Nora AI case study, and speculative BAII embodiment analysis.
+- Recorded that the Off Switch PDF was located but could not be text-extracted, and that the linked Zenodo and public websites remained inaccessible through the available browser; no claim of full-text or exhaustive archive review is made.
+- Identified candidate practices for TeSu—proportionate review depth, explicit source-state labels, critical archive evaluation, distinct memory permissions, provenance, and selective baseline comparisons—without amending the eight FCP principles or three-layer model.
+- Confirmed that FCP v3.2 behavioral testing remains closed and was not reopened by this research work.
+
 ## 2026-12-23 — External public research intake
 - Added an attributed, independently written digest of ShakaZulu333's three public GitHub repositories and selected agent-governance, FCP, memory, continuity, research, licensing, and publication sources.
 - Distinguished Shaka's public FCP v3.2 guide from the TeSu account's own three-layer FCP; no protocol principles or policy were changed.
