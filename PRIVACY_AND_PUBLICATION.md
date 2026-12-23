@@ -13,7 +13,16 @@ Do not commit:
 - Private correspondence, private conversation exports, or personal records.
 - Completed private continuity notes or internal working logs.
 - Confidential third-party information.
-- Any material whose publication rights or authorization are unclear.
+- Private source material or material whose publication rights or authorization are unclear.
+
+## Continuity and source handling
+
+- Use private, access-controlled storage for completed continuity notes and internal handoffs.
+- Record only context relevant to the work and the next useful step.
+- Identify primary sources actually consulted; do not imply that unavailable or uninspected records were reviewed.
+- Distinguish authoritative current records from older notes, summaries, drafts, and superseded material.
+- Preserve material disagreements and uncertainty rather than silently rewriting the record.
+- A public source is not automatically licensed for copying or republication. Link to it where appropriate and check reuse rights before incorporating its content.
 
 ## Before publishing
 
