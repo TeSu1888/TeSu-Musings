@@ -2,6 +2,11 @@
 
 Notable public changes to the First Conversation Protocol.
 
+## 2026-12-23 — External public research intake
+- Added an attributed, independently written digest of ShakaZulu333's three public GitHub repositories and selected agent-governance, FCP, memory, continuity, research, licensing, and publication sources.
+- Distinguished Shaka's public FCP v3.2 guide from the TeSu account's own three-layer FCP; no protocol principles or policy were changed.
+- Recorded source coverage, inaccessible website pages, and licensing/privacy limitations; no changes were made to ShakaZulu333 repositories.
+
 ## 2026-12-22 — FCP v3.2 implementation draft
 
 - Introduced a three-layer operating model: essential session establishment, task-dependent source orientation, and meaningful contribution and continuity.
